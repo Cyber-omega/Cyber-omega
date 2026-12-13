@@ -12,7 +12,7 @@
 ---
 
 <!-- BIO + YOUR PIXEL PHOTO -->
-<img align="right" src="./assets/me.png" width="185" alt="Anushka Pain" />
+<img align="right" src="me.png.jpeg" width="185" alt="Anushka Pain" />
 
 ### `> whoami`
 
