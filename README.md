@@ -6,7 +6,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/PLAYER-%40Cyber--omega-161B22?style=for-the-badge&logo=github&logoColor=A855F7" />
   <img src="https://img.shields.io/badge/CLASS-CSE_(Cyber_Security)-161B22?style=for-the-badge&logo=hackthebox&logoColor=22D3EE" />
-  <img src="https://img.shields.io/badge/GUILD-GDGoC_MSIT_Co--Organizer-161B22?style=for-the-badge&logo=google&logoColor=34D399" />
+  <img src="https://img.shields.io/badge/GUILD-GDGoC_MSIT_Organizer-161B22?style=for-the-badge&logo=google&logoColor=34D399" />
 </p>
 
 ---
@@ -22,7 +22,7 @@ Hey, I'm Anushka! I'm a final-year B.Tech CSE (Cyber Security) student in Kolkat
 
 - **Security & Research:** Benchmarking Post-Quantum Cryptography (`X25519 + ML-KEM`) handshake overhead in microservices (**BloatByte**) and building tamper-evident cloud storage with Merkle trees & Ed25519 (**Kryptonyx**)
 - **Engineering:** Shipping full-stack TypeScript and Python apps, from multimodal AI interview prep (**Protocall**) to autonomous logistics and procurement agents (**Haulic**, **Payfikr**)
-- **Community:** Co-Organizer at **GDGoC MSIT** (2026–2027), running hack days, cloud sessions, and campus developer events
+- **Community:** Organizer at **GDGoC MSIT** (2026–2027), running hack days, cloud sessions, and campus developer events
 
 <br clear="right"/>
 
